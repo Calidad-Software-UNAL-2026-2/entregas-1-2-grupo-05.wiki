@@ -1,9 +1,5 @@
 # Paso 1 — Extensión del Modelo Verbal
 
-> Recuerda: mínimo 1 funcionalidad adicional + 1 requisito de calidad
-> asociado, señalados explícitamente como decisión del equipo (no parte
-> del enunciado original).
-
 ## Funcionalidad adicional propuesta por el equipo
 
 **Nombre:** Bloqueo automático de acceso a una auditoría al retirar a un usuario.
