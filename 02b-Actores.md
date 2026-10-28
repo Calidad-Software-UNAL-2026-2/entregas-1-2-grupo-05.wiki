@@ -15,7 +15,7 @@ y de la extensión del Paso 1._
 |AC8 - Propietario|Se beneficia de la mejora en el proceso contable; no utiliza el sistema directamente.|Explícito (sección 2).|
 |AC9 - Director|Se beneficia de la mejora en el proceso contable; no utiliza el sistema directamente.|Explícito (sección 2).|
 |AC10 - Inversores|Ganan confianza en la empresa gracias a la mayor integridad de sus datos financieros y a la mejora de sus procesos de auditoría; no usan el sistema.|Explícito (sección 2).|
-|AC11 - Stakeholders|Partes interesadas que se benefician de la transparencia en la gestión financiera de la empresa; no usan el sistema.|Explícito (sección 2).|
+|AC11 - Interesados|Partes interesadas que se benefician de la transparencia en la gestión financiera de la empresa; no usan el sistema.|Explícito (sección 2).|
 
 
 
