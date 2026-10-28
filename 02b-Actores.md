@@ -9,7 +9,7 @@ y de la extensión del Paso 1._
 |AC2 - Contador|Colabora junto a los auditores en el proceso de auditoría.|Explícito (secciones 2 y 3; sin explicar funciones definidas en la sección 4).|
 |AC3 - Gerente financiero|Genera informes personalizados que resumen los hallazgos y consulta gráficos y métricas para la toma de decisiones.|Explícito (sección 4).|
 |AC4 - Administrador|Gestiona usuarios, asigna roles y revisa el historial de auditorías.|Explícito (sección 4).|
-|AC5 - Auditor principal|Auditor responsable de una auditoría en específico; puede retirar usuarios de ella.|Inferido (extensión del modelo verba).|
+|AC5 - Auditor principal|Auditor responsable de una auditoría en específico; puede retirar usuarios de ella.|Inferido (extensión del modelo verbal).|
 |AC6 - Usuario retirado|Miembro de una auditoría al que se le bloquea el acceso a ella; conserva el acceso a las demás auditorías en las que esté asignado.|Inferido (extensión del modelo verbal).|
 |AC7 - Software contable externo|Sistema del cual se importan datos financieros.|Explícito (secciones 3 y 4).|
 |AC8 - Propietario|Se beneficia de la mejora en el proceso contable; no utiliza el sistema directamente.|Explícito (sección 2).|
