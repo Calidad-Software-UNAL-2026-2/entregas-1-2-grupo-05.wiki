@@ -176,7 +176,7 @@ Se identificaron **22 riesgos**: 12 altos, 9 medios y 1 bajo. Las estrategias so
 | RSG-21 | Escalabilidad sin volumen objetivo definido | Técnica | Media | Medio | 4 (Medio) | Evitar | DP | 2 (Bajo) |
 | RSG-22 | Contenido malicioso en archivos importados o exportados | Datos y seguridad | Baja | Alto | 3 (Medio) | Mitigar | DS | 2 (Bajo) |
 
-Roles: **DP** = Dirección de proyecto / Product Owner; **AB** = Arquitectura y backend (Python/SQL); **FU** = Frontend y UX (JavaScript); **QA** = Aseguramiento de calidad; **DS** = DevOps, seguridad y backend.
+Roles e integrantes (asignados por sorteo con acuerdo del equipo): **DP** = Dirección de proyecto / Product Owner (`AbrahaMD1010`); **AB** = Arquitectura y backend (Python/SQL) (`Jolrueda`); **FU** = Frontend y UX (JavaScript) (`ssaldarriagas-crypto`); **QA** = Aseguramiento de calidad (`saestradac-design`); **DS** = DevOps, seguridad y backend (`andresaris1`). El responsable de cada riesgo es el *Assignee* de su issue.
 
 ### 4.1 Riesgos que no son evidentes sin conocer el dominio
 

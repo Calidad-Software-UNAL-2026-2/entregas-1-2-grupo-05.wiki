@@ -108,13 +108,15 @@ Se persigue **GG 2 Institucionalizar un proceso gestionado**: "El proceso está 
 
 ### 3.2 Roles
 
-| Código | Rol | Tarifa (COP/h) | Suplente |
-|---|---|---|---|
-| DP | Dirección de proyecto / Product Owner | 85.000 | QA |
-| AB | Arquitectura y backend (Python/SQL) | 80.000 | DS |
-| FU | Frontend y UX (JavaScript) | 65.000 | AB |
-| QA | Aseguramiento de calidad | 60.000 | FU |
-| DS | DevOps, seguridad y backend | 75.000 | AB |
+| Código | Rol | Integrante | Tarifa (COP/h) | Suplente |
+|---|---|---|---|---|
+| DP | Dirección de proyecto / Product Owner | `AbrahaMD1010` | 85.000 | QA |
+| AB | Arquitectura y backend (Python/SQL) | `Jolrueda` | 80.000 | DS |
+| FU | Frontend y UX (JavaScript) | `ssaldarriagas-crypto` | 65.000 | AB |
+| QA | Aseguramiento de calidad | `saestradac-design` | 60.000 | FU |
+| DS | DevOps, seguridad y backend | `andresaris1` | 75.000 | AB |
+
+Los integrantes se asignaron a los roles por sorteo, con acuerdo del equipo. En cada actividad `[ACT-XX]`, los *Assignees* son los integrantes de los roles que participan en ella.
 
 ---
 
