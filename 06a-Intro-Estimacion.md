@@ -41,9 +41,9 @@ El equipo no confía en una sola técnica. FPA mide el tamaño desde lo que el u
 | b) 3) "Define the costs and plan a budget." | **Se aplica** | Presupuesto, reservas y curva S |
 | b) 4) "Define roles, responsibilities, accountabilities, and authorities." | **Se aplica** | Cinco roles con dedicación por actividad. Sin ellos no hay costo ni se detecta sobrecarga |
 | b) 5) "Define the infrastructure and services required." | **Se aplica** | Nube, 2FA, correo y herramientas, porque tienen costo y fecha de inicio |
-| b) 6) "Plan the acquisition of materials and enabling system services supplied from outside the project." | **Parcial** | Se identifican y presupuestan las adquisiciones. La contratación queda fuera de esta entrega |
+| b) 6) "Plan the acquisition of materials and enabling systems and services supplied from outside the project." | **Parcial** | Se identifican y presupuestan las adquisiciones. La contratación queda fuera de esta entrega |
 | b) 7) "Generate and communicate a plan for project and technical management and execution, including reviews." | **Parcial** | Se generan el cronograma y el presupuesto. El plan se consolida en el Paso 8 |
-| **c) Activate the project.** 1) "Obtain authorization for the project." 2) "Submit requests and obtain commitments for necessary resources to perform the project." 3) "Implement project plans." | **No se aplica** | Supone que la licitación ya fue adjudicada |
+| **c) Activate the project.** 1) "Obtain approval to start the project." 2) "Submit requests and obtain commitments for necessary resources to perform the project." 3) "Implement project plans." | **No se aplica** | Supone que la licitación ya fue adjudicada |
 
 *Procesos relacionados no seleccionados:* 6.3.2 Evaluación y control del proyecto y 6.3.7 Medición. Necesitan datos de ejecución para comparar lo planeado con lo real. El plan deja preparado ese control: línea base de costos, porcentaje de avance planeado por semana y velocidad inicial.
 
