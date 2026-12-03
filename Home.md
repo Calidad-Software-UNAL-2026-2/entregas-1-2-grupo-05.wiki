@@ -16,9 +16,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | `ssaldarriagas-crypto` | Paso 5 — gestión de riesgos |
 | `AbrahaMD1010` | Paso 6 — estimación, cronograma y presupuesto |
-| `Jolrueda` | Paso 7 — proceso 1: |
-| `saestradac-design` | Paso 7 — proceso 2: |
-| `andresaris1` | Paso 7 — proceso 3: |
+| `Jolrueda` | Paso 7 — proceso 1: Diseño y Arquitectura ([[07c-Proceso-Diseno-Arquitectura]]) |
+| `saestradac-design` | Paso 7 — proceso 2: Verificación y Pruebas ([[07d-Proceso-Verificacion-Pruebas]]) |
+| `andresaris1` | Paso 7 — proceso 3: Construcción y Desarrollo ([[07e-Proceso-Construccion]]) |
 
 ## Estado de la entrega
 
