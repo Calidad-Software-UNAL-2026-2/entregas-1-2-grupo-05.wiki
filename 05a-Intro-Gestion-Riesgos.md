@@ -156,15 +156,15 @@ Se identificaron **22 riesgos**: 12 altos, 9 medios y 1 bajo. Las estrategias so
 | RSG-01 | API del software contable no disponible o incompatible | Externa | Alta | Alto | 9 (Alto) | Mitigar | AB | 4 (Medio) |
 | RSG-02 | No cumplir 10.000 transacciones en menos de 5 s con todas las reglas activas | Técnica | Media | Alto | 6 (Alto) | Mitigar | AB | 3 (Medio) |
 | RSG-03 | El motor omite hallazgos o genera demasiados falsos positivos | Técnica | Media | Alto | 6 (Alto) | Mitigar | QA | 3 (Medio) |
-| RSG-04 | Compromiso de disponibilidad contradictorio (90 % frente a 99,9 %) | Gestión | Alta | Alto | 9 (Alto) | Evitar | DP | 2 (Bajo) |
+| RSG-04 | Compromiso de disponibilidad contradictorio (90 % frente a 99,9 %) | Gestión | Alta | Alto | 9 (Alto) | Evitar | QA | 2 (Bajo) |
 | RSG-05 | Exposición de datos financieros entre empresas o auditorías | Datos y seguridad | Media | Alto | 6 (Alto) | Mitigar | DS | 3 (Medio) |
 | RSG-06 | Pérdida de segregación de funciones por el acceso administrativo transversal | Normativa y legal | Media | Alto | 6 (Alto) | Evitar | DP | 2 (Bajo) |
-| RSG-07 | El bloqueo por retiro supera 10 s o pierde trabajo guardado | Técnica | Media | Medio | 4 (Medio) | Mitigar | DS | 2 (Bajo) |
+| RSG-07 | El bloqueo por retiro supera 10 s o pierde trabajo guardado | Técnica | Media | Medio | 4 (Medio) | Mitigar | FU | 2 (Bajo) |
 | RSG-08 | Incumplimiento en el tratamiento de datos personales | Normativa y legal | Media | Alto | 6 (Alto) | Transferir | DP | 3 (Medio) |
 | RSG-09 | Bitácora alterable por personal con acceso a la base de datos | Datos y seguridad | Baja | Alto | 3 (Medio) | Mitigar | DS | 2 (Bajo) |
-| RSG-10 | Política de conservación de evidencias sin definir | Normativa y legal | Media | Medio | 4 (Medio) | Evitar | DP | 2 (Bajo) |
+| RSG-10 | Política de conservación de evidencias sin definir | Normativa y legal | Media | Medio | 4 (Medio) | Evitar | QA | 2 (Bajo) |
 | RSG-11 | Metas de -30 % y -20 % imposibles de demostrar | Gestión | Alta | Medio | 6 (Alto) | Mitigar | QA | 2 (Bajo) |
-| RSG-12 | Usuarios clave no disponibles por cierre contable y temporada tributaria | Usuario y adopción | Alta | Medio | 6 (Alto) | Mitigar | DP | 2 (Bajo) |
+| RSG-12 | Usuarios clave no disponibles por cierre contable y temporada tributaria | Usuario y adopción | Alta | Medio | 6 (Alto) | Mitigar | FU | 2 (Bajo) |
 | RSG-13 | No alcanzar SUS de 80 ni la curva de aprendizaje de 2 h | Usuario y adopción | Media | Medio | 4 (Medio) | Mitigar | FU | 2 (Bajo) |
 | RSG-14 | Gráficos e informes no accesibles según WCAG 2.1 AA | Usuario y adopción | Media | Medio | 4 (Medio) | Mitigar | FU | 2 (Bajo) |
 | RSG-15 | Crecimiento del alcance por nuevos conectores y formatos | Gestión | Alta | Medio | 6 (Alto) | Evitar | DP | 2 (Bajo) |
@@ -172,8 +172,8 @@ Se identificaron **22 riesgos**: 12 altos, 9 medios y 1 bajo. Las estrategias so
 | RSG-17 | Importación de montos o fechas alterados sin error visible | Datos y seguridad | Alta | Alto | 9 (Alto) | Mitigar | AB | 3 (Medio) |
 | RSG-18 | Estimación sin datos históricos frente a un plazo fijo | Gestión | Media | Alto | 6 (Alto) | Mitigar | DP | 4 (Medio) |
 | RSG-19 | Indisponibilidad de un integrante con rol único | Gestión | Media | Medio | 4 (Medio) | Aceptar | DP | 4 (Medio) |
-| RSG-20 | Cambio normativo contable o tributario durante el proyecto | Normativa y legal | Baja | Medio | 2 (Bajo) | Aceptar | DP | 1 (Bajo) |
-| RSG-21 | Escalabilidad sin volumen objetivo definido | Técnica | Media | Medio | 4 (Medio) | Evitar | DP | 2 (Bajo) |
+| RSG-20 | Cambio normativo contable o tributario durante el proyecto | Normativa y legal | Baja | Medio | 2 (Bajo) | Aceptar | QA | 1 (Bajo) |
+| RSG-21 | Escalabilidad sin volumen objetivo definido | Técnica | Media | Medio | 4 (Medio) | Evitar | AB | 2 (Bajo) |
 | RSG-22 | Contenido malicioso en archivos importados o exportados | Datos y seguridad | Baja | Alto | 3 (Medio) | Mitigar | DS | 2 (Bajo) |
 
 Roles e integrantes (asignados por sorteo con acuerdo del equipo): **DP** = Dirección de proyecto / Product Owner (`AbrahaMD1010`); **AB** = Arquitectura y backend (Python/SQL) (`Jolrueda`); **FU** = Frontend y UX (JavaScript) (`ssaldarriagas-crypto`); **QA** = Aseguramiento de calidad (`saestradac-design`); **DS** = DevOps, seguridad y backend (`andresaris1`). El responsable de cada riesgo es el *Assignee* de su issue.
