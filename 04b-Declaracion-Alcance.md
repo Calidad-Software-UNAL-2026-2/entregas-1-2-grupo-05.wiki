@@ -4,21 +4,46 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
+| **O1. Beneficio de negocio** | Reducir al menos un 30 % el tiempo de una auditoría y al menos un 20 % los errores reportados, frente a la medición del proceso manual (ACT-04) repetida en el piloto (ACT-28). Origen: modelo verbal, sección 3, y N-1. |
+| **O2. Alcance funcional** | Entregar los 30 requisitos funcionales de los módulos MOD-01 a MOD-05, incluida la extensión del Paso 1 (retiro de usuarios con bloqueo automático). |
+| **O3. Calidad** | Cumplir los 14 RNF aprobados, en especial 10.000 transacciones en menos de 5 s, informes en 3 s o menos en el 95 % de los casos, disponibilidad del 99,9 %, SUS de 80 o más, aprendizaje en 2 h o menos, WCAG 2.1 AA y 2FA en el 100 % de las cuentas. |
+| **O4. Plazo** | Poner AuditTrack en producción y cerrar el proyecto dentro de seis meses: del 18/01/2027 al 16/07/2027 (cierre planeado el 18/06/2027; ver [[06a-Intro-Estimacion]]). |
+| **O5. Costo** | Ejecutar dentro de la línea base de costos de $ 240.110.145; el presupuesto total, con reserva de gestión, es de $ 259.318.957 (ver [[06b-Presupuesto-Curva-S]]). |
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
+| Gestión — plazo | Duración máxima de seis meses, fijada por el modelo verbal. |
+| Gestión — equipo | Cinco integrantes, cada uno con un rol (DP, AB, FU, QA y DS) y carga académica paralela. |
+| Gestión — presupuesto | El proyecto no puede superar la línea base de costos sin usar la reserva de gestión, que autoriza el nivel directivo. |
+| Tecnológica | Python y JavaScript, bases de datos SQL y herramientas de visualización de datos, según el modelo verbal. Aplicación web para navegadores comunes. |
+| Tecnológica — integración | Un único software contable integrado por API; para los demás, importación de archivos CSV y Excel. |
+| Normativa | Tratamiento de datos personales según la Ley 1581 de 2012; conservación de papeles de trabajo por diez años (Ley 962 de 2005, art. 28); accesibilidad WCAG 2.1. |
+| Seguridad | Cifrado en tránsito y en reposo, y autenticación de dos factores obligatoria, según el modelo verbal. |
+| Herramienta de gestión | GitHub como sistema habilitante: wiki, issues, Project y Actions. |
 
 ## 3. Qué entra en el alcance
 
--
+- **MOD-00 Transversal y MOD-01 a MOD-05**: usuarios y roles, gestión de auditorías, importación y gestión de datos financieros, análisis de auditoría, e informes y visualización (30 RF y 14 RNF).
+- **Extensión del Paso 1:** retiro de un usuario de una auditoría con bloqueo automático en 10 s o menos, aviso en la sesión activa y conservación de sus aportes (RF-20 y RF-21).
+- **Integración** con un software contable por API, más importación de CSV y Excel con mapeo de columnas y validación.
+- **Seguridad:** 2FA, cifrado, permisos por auditoría y bitácora inalterable.
+- **Infraestructura** en la nube con entornos de desarrollo, pruebas y producción, copias de respaldo y monitoreo.
+- **Verificación y validación** de todos los RNF, incluida una prueba de penetración externa.
+- **Manuales por rol, capacitación y un piloto** con una auditoría real medida contra el proceso manual.
+- **Transferencia** del código, la documentación y el acta de cierre.
 
 ## 4. Qué NO entra en el alcance
 
--
+- Más de un conector por API con software contable. Los demás se tramitan como cambio de alcance (RSG-15).
+- Llevar la contabilidad: AuditTrack audita información contable, no la registra ni reemplaza al software contable.
+- Facturación electrónica, declaraciones tributarias o cualquier integración con la DIAN.
+- Emitir automáticamente la opinión o el dictamen del auditor: el sistema apoya el juicio profesional, no lo sustituye.
+- Migrar auditorías o papeles de trabajo históricos anteriores al piloto.
+- Aplicaciones móviles nativas: el acceso es por navegador web adaptable.
+- Modelos predictivos o de inteligencia artificial para detectar fraude.
+- Operación, soporte y mantenimiento después del cierre, que se contratarían por separado.
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
@@ -26,11 +51,20 @@
 
 ## 5. EDT / WBS
 
-_Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
-Arrastra la imagen/captura directamente a este editor — GitHub la sube
-y genera el enlace automáticamente._
+La EDT se organiza por los entregables del ciclo de vida definido en [[04c-Modelo-Ciclo-Vida]]. Cada elemento del nivel 1 es un hito (Milestone H1 a H8) y cada paquete de trabajo del nivel 2 es una actividad del cronograma (`[ACT-01]` a `[ACT-29]`).
 
-<!-- Arrastra aquí la imagen del EDT -->
+![EDT de AuditTrack](https://raw.githubusercontent.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-05/main/docs/entrega-1/img/edt.png)
+
+| Nivel 1 (entregable) | Paquetes de trabajo (nivel 2) | Producto que se entrega |
+|---|---|---|
+| 1. Gestión del proyecto (H1) | 1.1 Plan base · 1.2 Plan de calidad, seguridad y riesgos | PMP, línea base de riesgos |
+| 2. Requisitos (H2) | 2.1 Refinamiento de RF y RNF · 2.2 Medición del proceso manual · 2.3 Línea base de requisitos | Especificación aprobada y medición de referencia |
+| 3. Diseño y arquitectura (H3) | 3.1 Arquitectura y modelo SQL · 3.2 Seguridad y cumplimiento · 3.3 UX/UI accesible · 3.4 Prueba técnica de API y 10.000 transacciones · 3.5 Nube y CI/CD | Documento de arquitectura, prototipos y entornos |
+| 4. Incremento 1 (H4) | 4.1 MOD-01 usuarios, roles y 2FA · 4.2 MOD-02 auditorías · 4.3 Retiro y bloqueo | Incremento 1 verificado |
+| 5. Incremento 2 (H5) | 5.1 Importación CSV/Excel · 5.2 Integración por API | Incremento 2 verificado |
+| 6. Incremento 3 (H6) | 6.1 Motor de análisis · 6.2 Hallazgos · 6.3 Informes y Excel · 6.4 Paneles y comparativas | Incremento 3 verificado |
+| 7. Verificación y validación (H7) | 7.1 Casos y datos de prueba · 7.2 Integración y regresión · 7.3 Rendimiento y carga · 7.4 Seguridad y penetración · 7.5 Usabilidad y accesibilidad · 7.6 Corrección y regresión final | Informe de verificación de los 14 RNF |
+| 8. Transición y cierre (H8) | 8.1 Manuales y capacitación · 8.2 Despliegue a producción · 8.3 Piloto y medición · 8.4 Cierre y transferencia | Sistema en producción, resultado del piloto y acta |
 
 ## 6. Índice de entregables del proyecto
 
