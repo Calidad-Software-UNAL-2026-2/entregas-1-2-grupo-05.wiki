@@ -14,7 +14,7 @@ El bloqueo revoca el acceso, pero no borra los aportes hechos por el usuario. Su
 
 ## Requisito de calidad asociado
 
-Tras retirar a un usuario de una auditoría, su acceso a esa auditoría debe bloquearse en al menos 10 segundos en el 100 % de los casos, incluso si tiene una sesión abierta, sin afectar su acceso a las demás auditorías en las que sigue asignado. Se verificará con pruebas de acceso por rol, coprobando que el usuario retirado no pueda consultar ni modificar la auditoría, que el aviso en pantalla se muestre difuminando el fondo en los mismos 10 segundos desde que se solicite el retiro, y que los cambios guardados antes del bloqueo se conservan mientras que los no guardados se descartan.
+Tras retirar a un usuario de una auditoría, su acceso a esa auditoría debe bloquearse en a lo sumo 10 segundos en el 100 % de los casos, incluso si tiene una sesión abierta, sin afectar su acceso a las demás auditorías en las que sigue asignado. Se verificará con pruebas de acceso por rol, comprobando que el usuario retirado no pueda consultar ni modificar la auditoría, que el aviso en pantalla se muestre difuminando el fondo en los mismos 10 segundos desde que se solicite el retiro, y que los cambios guardados antes del bloqueo se conservan mientras que los no guardados se descartan.
 
 ## Justificación de la decisión
 
