@@ -10,13 +10,15 @@ ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 Registren aquí el reparto antes de empezar.
 
+> Reparto hecho por sorteo con acuerdo del equipo. Los procesos del Paso 7 se nombran al cerrar la selección de [[07a-Aplicacion-Normativa]].
+
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+| `ssaldarriagas-crypto` | Paso 5 — gestión de riesgos |
+| `AbrahaMD1010` | Paso 6 — estimación, cronograma y presupuesto |
+| `Jolrueda` | Paso 7 — proceso 1: |
+| `saestradac-design` | Paso 7 — proceso 2: |
+| `andresaris1` | Paso 7 — proceso 3: |
 
 ## Estado de la entrega
 
