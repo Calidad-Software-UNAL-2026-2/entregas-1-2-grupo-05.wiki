@@ -1,4 +1,4 @@
-# Paso 7 — Caracterización del proceso: Diseño y Arquitectura
+# Paso 7C — Caracterización del proceso: Diseño y Arquitectura
 
 > **Líder del ejercicio de *tailoring*:** `Jolrueda` (ver [[Home]]). Esta página se creó a partir de [[07b-Molde-Caracterizacion-Proceso]]; las secciones 2 a 4 desarrollan la caracterización normativa y la narrativa de implementación del proceso.
 
