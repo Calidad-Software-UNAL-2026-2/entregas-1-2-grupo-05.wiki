@@ -29,7 +29,7 @@ La aprobación de cada integrante se registra con un comentario en el issue de r
 |---|---|---|---|
 | 1.0 | 02/12/2026 | Versión inicial: secciones 1 a 9 y resumen de brechas | Entrega 1 |
 | 1.1 | 07/12/2026 | 1.1.4, 4.5, 5.1.1 y resumen de brechas | Se redactó el contrato ([[08b-Contrato]]): los pagos, el acta de aceptación y el procedimiento de rechazo dejan de ser brecha. El equipo aprobó por consenso los puntos de Planning Poker (07/12/2026) |
-| 2.0 | 13/12/2026 | Portada, 1.2, 2, 3, 4.2, 4.5, 6.5, 8.4, 8.6, 8.7, 8.8, 8.9, 9 y resumen de brechas | Entrega 2: se incorporan el plan de medición de la calidad del producto y en uso, los KPI de los procesos críticos, el primer ciclo PDCA y las prácticas de mejora continua |
+| 2.0 | 13/12/2026 | Portada, 1.2, 2, 3, 4.2, 4.5, 6.5, 8.4, 8.6, 8.7, 8.8, 8.9, 9 y resumen de brechas | Entrega 2: se incorporan el plan de medición de la calidad del producto y en uso, los KPI de los procesos críticos, el primer ciclo PDCA y las prácticas de mejora continua. Se cierra la brecha del Paso 7 al corregir sus citas textuales |
 
 ## Prefacio
 
@@ -501,8 +501,7 @@ Verificación y Pruebas es uno de los tres procesos críticos seleccionados en [
 | 4.5 | La comprobación de disponibilidad mensual requiere un periodo de observación de un mes completo | Durante la operación |
 | 5.1.4 | Sin criterios formales de entrada y salida de la capacitación | Revisión del PMP 3.0 |
 | 8.2 | Sin criterios de éxito medibles por tipo de decisión | Revisión del PMP 3.0 |
-| 8.9 y Paso 7 | Las caracterizaciones de 07c, 07d y 07e están completas, pero 102 de sus 144 citas no coinciden con el texto oficial de la ISO 12207 o de CMMI | Al cerrar el issue #120 |
 | 6.5 | Las descripciones de 6 medidas de producto (RAv-1-G, RRe-1-G, SCo-1-G, SAc-1-G, UAc-1-G y ULe-1-G) se reconstruyeron de fuentes secundarias porque la ISO/IEC 25023 no está disponible para el equipo | Al contrastarlas con el texto de la norma |
 | 8.7 | La medida de capacidad (RNF-07) queda pendiente hasta que el cliente acuerde el volumen objetivo (RSG-21) | Al acordar el volumen en ACT-03 |
 
-**Brechas cerradas en esta versión:** plan de medición de la calidad (antes en 6.5 y 8.7) y KPI de proceso (antes en 4.2), cubiertos por la Entrega 2.
+**Brechas cerradas en esta versión:** plan de medición de la calidad (antes en 6.5 y 8.7) y KPI de proceso (antes en 4.2), cubiertos por la Entrega 2; y caracterización de los tres procesos críticos del Paso 7 (antes en 8.9), con sus 172 citas cotejadas contra el texto oficial de la ISO/IEC/IEEE 12207:2017 y de CMMI-DEV v1.3 (issue #120).
