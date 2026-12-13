@@ -28,7 +28,7 @@ La aprobación de cada integrante se registra con un comentario en el issue de r
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
 | 1.0 | 02/12/2026 | Versión inicial: secciones 1 a 9 y resumen de brechas | Entrega 1 |
-| 1.1 | 07/12/2026 | 1.1.4, 4.5, 5.1.1 y resumen de brechas | Se redactó el contrato ([[08b-Contrato]]): los pagos, el acta de aceptación y el procedimiento de rechazo dejan de ser brecha. Se revisaron los valores de Planning Poker |
+| 1.1 | 07/12/2026 | 1.1.4, 4.5, 5.1.1 y resumen de brechas | Se redactó el contrato ([[08b-Contrato]]): los pagos, el acta de aceptación y el procedimiento de rechazo dejan de ser brecha. El equipo aprobó por consenso los puntos de Planning Poker (07/12/2026) |
 | 2.0 | 13/12/2026 | Portada, 1.2, 2, 3, 4.2, 4.5, 6.5, 8.4, 8.6, 8.7, 8.8, 8.9, 9 y resumen de brechas | Entrega 2: se incorporan el plan de medición de la calidad del producto y en uso, los KPI de los procesos críticos, el primer ciclo PDCA y las prácticas de mejora continua |
 
 ## Prefacio
@@ -273,7 +273,7 @@ R = responsable, A = aprueba, C = consultado. Responsables de los riesgos: ver *
 
 El tamaño se estimó con tres técnicas ([[06a-Intro-Estimacion]]):
 - **FPA:** 278 PF sin ajustar y 314,14 ajustados, equivalentes a 2.513 h con un supuesto de 8 h/PF.
-- **Planning Poker:** 167 puntos y una velocidad pronosticada de 36 puntos por sprint, es decir, 4,64 sprints de construcción.
+- **Planning Poker:** 167 puntos, aprobados por consenso del equipo el 07/12/2026 a partir de una referencia por analogía, y una velocidad pronosticada de 36 puntos por sprint, es decir, 4,64 sprints de construcción.
 - **PERT:** 2.392 h en 103,83 días hábiles.
 
 Las tres coinciden con diferencias de 5 % a 14 %. **Confianza:** P80 = 107 días y P95 = 110 días.

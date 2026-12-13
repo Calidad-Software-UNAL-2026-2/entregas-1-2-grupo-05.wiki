@@ -147,7 +147,7 @@ RF-03 no suma transacciones, porque es una regla de permisos sobre procesos ya c
 
 Se usa la escala de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) con dos historias de referencia: **RF-05 = 3** y **RF-07 = 5**. El Product Owner presenta y no vota. Las cartas se revelan a la vez y no se promedian: si hay dispersión, explican los extremos y se vuelve a votar.
 
-Los puntos siguientes constituyen la referencia de tamaño utilizada para dimensionar el plan de construcción.
+**Estimación aprobada.** Se partió de una estimación de referencia por analogía con las historias RF-05 y RF-07. En la reunión del **07/12/2026**, el equipo la revisó historia por historia y **aprobó por consenso** los puntos de las 30 historias (AB, FU, QA y DS; el Product Owner presentó y no votó). Son los valores oficiales del plan de construcción y se recalibrarán con la velocidad observada al cerrar el primer sprint. El registro está en [AuditTrack_Planning_Poker_votacion.xlsx](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-05/blob/main/docs/entrega-1/AuditTrack_Planning_Poker_votacion.xlsx).
 
 | Módulo | Historias (puntos) | Total |
 |---|---|---|
