@@ -6,7 +6,7 @@
 |---|---|
 | Proyecto | AuditTrack — Sistema de Auditoría Contable |
 | Documento | Plan de Gestión del Proyecto (PMP), estructura ISO/IEC/IEEE 16326:2009 |
-| Identificador | PMP-AT-G05 · versión 1.0 |
+| Identificador | PMP-AT-G05 · versión 2.0 |
 | Fecha de emisión | Diciembre de 2026 |
 | Organización emisora | Grupo 05 — Calidad de Software, Universidad Nacional de Colombia (consultora proponente en la licitación) |
 
@@ -27,7 +27,9 @@ La aprobación de cada integrante se registra con un comentario en el issue de r
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | Diciembre de 2026 | Versión inicial | Entrega 1 |
+| 1.0 | 02/12/2026 | Versión inicial: secciones 1 a 9 y resumen de brechas | Entrega 1 |
+| 1.1 | 07/12/2026 | 1.1.4, 4.5, 5.1.1 y resumen de brechas | Se redactó el contrato ([[08b-Contrato]]): los pagos, el acta de aceptación y el procedimiento de rechazo dejan de ser brecha. Se revisaron los valores de Planning Poker |
+| 2.0 | 13/12/2026 | Portada, 1.2, 2, 3, 4.2, 4.5, 6.5, 8.4, 8.6, 8.7, 8.8, 8.9, 9 y resumen de brechas | Entrega 2: se incorporan el plan de medición de la calidad del producto y en uso, los KPI de los procesos críticos, el primer ciclo PDCA y las prácticas de mejora continua |
 
 ## Prefacio
 
@@ -125,7 +127,7 @@ Duración esperada: 103,83 días hábiles (P95 = 110), con 19 días de colchón 
 
 ### 1.2 Evolución del plan
 
-El PMP es un documento vivo en la wiki, cuyo historial de git es su control de configuración. La versión 1.0 es la línea base de la Entrega 1. Se actualiza de forma **programada** al cierre de cada hito y de forma **no programada** cuando un riesgo alto se materializa, cuando se aprueba un cambio de alcance o cuando la velocidad observada se desvía más de un 20 % del pronóstico. Cada cambio se registra en el historial de cambios con las secciones afectadas y el motivo, se revisa por un integrante distinto del autor y se comunica en el issue de seguimiento del hito.
+El PMP es un documento vivo en la wiki, cuyo historial de git es su control de configuración. La versión 1.0 es la línea base de la Entrega 1 y la 2.0 incorpora el plan de calidad de la Entrega 2. Se actualiza de forma **programada** al cierre de cada hito y de forma **no programada** cuando un riesgo alto se materializa, cuando se aprueba un cambio de alcance, cuando la velocidad observada se desvía más de un 20 % del pronóstico o cuando un ciclo PDCA estandariza un cambio en un proceso. Cada cambio se registra en el historial de cambios con las secciones afectadas y el motivo, se revisa por un integrante distinto del autor y se comunica en el issue de seguimiento del hito.
 
 ---
 
@@ -142,9 +144,13 @@ El PMP es un documento vivo en la wiki, cuyo historial de git es su control de c
 | Cohn, M. (2005). *Agile Estimating and Planning* | Planning Poker y pronóstico de velocidad |
 | W3C, WCAG 2.1 | Accesibilidad (RNF-06) |
 | Ley 1581 de 2012 y Ley 962 de 2005 (Colombia) | Datos personales y conservación de documentos |
-| Rúbrica de la Entrega 1 y guía de implementación en GitHub | Entregables y criterios |
+| ISO/IEC 25010:2011, modelo de calidad de sistemas y software | Características de calidad del producto y en uso (Entrega 2) |
+| ISO/IEC 25023:2016 y ISO/IEC 25022:2016 | Medidas de calidad del producto y en uso (Entrega 2) |
+| Basili, V., Caldiera, G. y Rombach, H. D. (1994). *The Goal Question Metric Approach* | Objetivos, preguntas y métricas (GQM) |
+| Brooke, J. (1996). *SUS: A quick and dirty usability scale*; Bangor, A., Kortum, P. y Miller, J. (2009) | Cuestionario e interpretación del SUS |
+| Rúbricas de las Entregas 1 y 2 y guías de implementación en GitHub | Entregables y criterios |
 
-**Desviación declarada:** la ISO/IEC/IEEE 16326:2009 remite a la ISO/IEC 12207:2008, pero el proyecto aplica la versión 2017, que es la del curso. Los procesos de planificación, riesgos y control conservan propósito y actividades equivalentes, y las citas textuales de los Pasos 5 a 7 provienen de la versión 2017.
+**Desviación declarada:** la Entrega 2 usa la ISO/IEC 25010:2011 y no la versión 2023 vista en clase, porque las medidas de la ISO/IEC 25023 y la 25022 están construidas sobre la de 2011. La ISO/IEC/IEEE 16326:2009 remite a la ISO/IEC 12207:2008, pero el proyecto aplica la versión 2017, que es la del curso. Los procesos de planificación, riesgos y control conservan propósito y actividades equivalentes, y las citas textuales de los Pasos 5 a 7 provienen de la versión 2017.
 
 ## 3. Definiciones
 
@@ -160,6 +166,12 @@ El PMP es un documento vivo en la wiki, cuyo historial de git es su control de c
 | 2FA | Autenticación de dos factores |
 | Hallazgo | Resultado de la auditoría que el auditor documenta con evidencia, severidad y responsable |
 | Materialidad | Monto a partir del cual una diferencia contable se considera relevante para la auditoría |
+| GQM | Goal-Question-Metric: método que deriva cada métrica de una pregunta y cada pregunta de un objetivo |
+| KPI | Indicador clave de desempeño de un proceso, con meta y umbral de alerta |
+| DRE | Eficacia de eliminación de defectos: proporción de defectos detectados antes de producción |
+| PDCA | Ciclo Planificar-Hacer-Verificar-Actuar con el que se corrige un proceso desviado |
+| Necesidad implícita | Necesidad del dominio que ningún requisito de la línea base declara; se registra sin modificar esa línea base |
+| CAR / MED | Prefijos de los issues de característica de calidad y de medida de producto |
 
 ---
 
@@ -183,7 +195,7 @@ El proyecto sigue un **modelo incremental** ([[04c-Modelo-Ciclo-Vida]]). Requisi
 
 Al cerrar cada hito, el equipo hace una retrospectiva corta. Revisa las desviaciones de cronograma y costo, los defectos que escaparon de la verificación y los riesgos materializados, analiza la causa raíz de los que se repitan y registra una acción de mejora como issue. Los procesos que más se vigilan son los tres críticos del Paso 7: Diseño y Arquitectura, Verificación y Pruebas, y Construcción.
 
-**Brecha:** los indicadores con los que se medirá esa mejora (KPI por proceso) se definen en la Entrega 2 (E2-03 y E2-04).
+Cada proceso crítico tiene sus KPI con meta y umbral de alerta: [[E2-03b-KPI-Diseno-Arquitectura]], [[E2-03c-KPI-Verificacion-Pruebas]] y [[E2-03d-KPI-Construccion]]. **Cuando un KPI cruza su umbral se abre un ciclo PDCA** (disparo, Ishikawa, cinco porqués, plan, ejecución a pequeña escala, verificación contra la línea base y estandarización). El primer ciclo ([[E2-04a-Ciclo-PDCA]]) atacó el KPI-3 de Verificación y Pruebas, que bajó a 0,85 al cerrar el incremento 2; tras el ciclo llegó a 0,98 y sus cambios se estandarizaron en las secciones 8.4 y 8.9 de este plan. Entre ciclos, el equipo aplica cuatro prácticas de mejora continua ([[E2-05a-Practicas-Mejora-Continua]]): contratos de interfaz con pruebas en la integración continua, pruebas automáticas de conciliación contable, revisión cruzada con lista de chequeo y retrospectiva cuantitativa por incremento.
 
 ### 4.3 Plan de infraestructura
 
@@ -216,6 +228,8 @@ El equipo trabaja en remoto; no se requieren oficinas. La seguridad física se r
 | RNF-08, RNF-09, RNF-14 | Cifrado, 2FA en el 100 % de las cuentas, bitácora inalterable | Prueba de penetración (ACT-23) e inspección |
 | Extensión (RF-20, RF-21) | Bloqueo en 10 s o menos en el 100 % de los casos | Prueba de acceso por rol |
 | Metas de negocio | -30 % de tiempo y -20 % de errores | Piloto frente a línea base (ACT-28) |
+
+Los criterios de los RNF se miden con el plan de medición de producto (issues `[MED-XX]`, #109 a #118, agrupados en la vista **Plan de Medición**) y con las medidas de calidad en uso de [[E2-02a-Calidad-En-Uso]]: tareas completadas sin ayuda (90 % o más), tiempo de la tarea del auditor (70 % o menos del proceso manual) y SUS (80 o más).
 
 El cliente y la consultora firman el acta de aceptación al cerrar H8. El contrato establece el contenido del acta y el procedimiento de rechazo. La disponibilidad mensual requiere observación durante un mes completo; un piloto más corto no la demuestra por sí solo.
 
@@ -341,7 +355,15 @@ El costo real se reporta cada dos semanas (horas registradas por tarifa más fac
 
 ### 6.5 Plan de aseguramiento de la calidad
 
-QA lidera el proceso de Gestión de Calidad. Incluye revisión de código entre pares, verificación de cada RNF con su método (ver 4.5), revisión cruzada de los artefactos antes de cada línea base, y evaluación de proveedores antes de contratar (nube, 2FA, prueba de penetración). **Brecha:** el plan de medición de la calidad del producto, del uso y del proceso se desarrolla en la Entrega 2 (E2-01 a E2-03).
+QA lidera el proceso de Gestión de Calidad. Incluye revisión de código entre pares, verificación de cada RNF con su método (ver 4.5), revisión cruzada de los artefactos antes de cada línea base, y evaluación de proveedores antes de contratar (nube, 2FA, prueba de penetración).
+
+La calidad se controla desde tres perspectivas:
+
+| Perspectiva | Qué se mide | Dónde |
+|---|---|---|
+| Producto | 5 características de la ISO/IEC 25010 (adecuación funcional, eficiencia de desempeño, fiabilidad, seguridad y usabilidad) con 10 medidas de la ISO/IEC 25023, 3 de ellas necesidades implícitas del dominio | [[E2-01a-Seleccion-Caracteristicas]] e issues #104 a #118 |
+| Uso | Efectividad, eficiencia y satisfacción en 3 escenarios con actores reales del proyecto, con 4 medidas de la ISO/IEC 25022 | [[E2-02a-Calidad-En-Uso]] |
+| Proceso | 13 KPI de los tres procesos críticos, con meta y umbral de alerta | Páginas E2-03b, E2-03c y E2-03d |
 
 ### 6.6 Plan de gestión de subcontratistas
 
@@ -394,6 +416,7 @@ La estrategia, las categorías, las escalas, los umbrales y el *tailoring* de la
 - **Control de cambios:** cada cambio a una línea base se hace por pull request o commit con un mensaje que nombra el paso y el artefacto, y lo revisa una persona distinta del autor.
 - **Comité de cambios:** DP y el responsable del área afectada.
 - **Estado:** el historial de git y de los issues. Los interesados se notifican con un comentario en el issue del hito.
+- **Elementos de configuración agregados en la versión 2.0** (estandarizados por el primer ciclo PDCA): el catálogo de errores sembrados y los lotes contables sintéticos. Tienen versión y control de cambios, y se actualizan con cada historia que incorpore o cambie una fuente o un formato de datos.
 
 ### 8.5 Gestión de la información
 
@@ -415,11 +438,20 @@ No se prevé publicidad externa del proyecto; cualquier comunicación pública l
 
 ### 8.6 Aseguramiento de la calidad
 
-Ver 6.5. QA tiene autoridad para detener la liberación de un incremento si un RNF no tiene evidencia de cumplimiento.
+Ver 6.5. QA tiene autoridad para detener la liberación de un incremento si un RNF no tiene evidencia de cumplimiento, o si un KPI de Verificación y Pruebas está por debajo de su umbral de alerta.
 
 ### 8.7 Medición
 
-Durante la ejecución se miden la velocidad, el valor ganado (SPI y CPI), los defectos por incremento y los indicadores de los RNF. **Brecha:** el plan de medición completo, con objetivos GQM, métricas y umbrales, se define en la Entrega 2.
+Todas las medidas se definen con GQM: cada una parte de un objetivo con la plantilla de Basili, se responde con una pregunta y se calcula con una métrica que indica qué se cuenta, de dónde sale el dato, cuándo se recolecta, su escala y su umbral justificado.
+
+| Qué se mide | Cuándo | Responsable |
+|---|---|---|
+| Medidas de producto (#109 a #118) | En cada integración continua, al cerrar cada incremento y en ACT-22 a ACT-24 | Responsable de cada característica (*Assignee* del issue `[CAR-XX]`) |
+| Medidas de calidad en uso | En la prueba de usabilidad (ACT-24) y en el piloto (ACT-28) | FU y QA |
+| KPI de los procesos críticos | En cada sprint, cada semana del tramo crítico o al cerrar cada incremento, según el KPI | Líder de cada proceso |
+| Velocidad, SPI y CPI | Al cerrar cada sprint y cada hito | DP |
+
+Los resultados se publican en las vistas **Plan de Medición** y **Roadmap** del Project y se revisan en la retrospectiva de cada incremento.
 
 ### 8.8 Revisiones y auditorías
 
@@ -429,11 +461,14 @@ Durante la ejecución se miden la velocidad, el valor ganado (SPI y CPI), los de
 | Revisión de hito con el cliente | H1 a H8 | Equipo y cliente |
 | Revisión de código | En cada cambio | Un par del autor |
 | Auditoría de seguridad externa | Semana 18 | Subcontratista |
+| Revisión con lista de chequeo y análisis de causa raíz | Antes de cada línea base y ante defectos recurrentes | Un integrante distinto del autor, con la lista que mantiene QA |
+| Retrospectiva cuantitativa | Al cerrar cada incremento (H4, H5 y H6) | Todo el equipo, coordinado por DP |
 
 ### 8.9 Verificación y validación
 
 - **Verificación:** pruebas unitarias en cada incremento, integración y regresión (ACT-21), rendimiento (ACT-22), seguridad (ACT-23) y usabilidad y accesibilidad (ACT-24).
-- **Validación:** el piloto con una auditoría real (ACT-28) contra las metas de negocio.
+- **Validación:** el piloto con una auditoría real (ACT-28) contra las metas de negocio y las medidas de calidad en uso.
+- **Estandarizado por el primer ciclo PDCA:** el KPI-3 (detección de errores sembrados) se calcula en cada integración y se desagrega por fuente de datos (CSV, Excel y API), y toda fuente nueva exige muestras reales anonimizadas para alimentar el catálogo de errores.
 
 Verificación y Pruebas es uno de los tres procesos críticos seleccionados en [[07a-Aplicacion-Normativa]]; su *tailoring* detallado está en [[07d-Proceso-Verificacion-Pruebas]].
 
@@ -444,6 +479,7 @@ Verificación y Pruebas es uno de los tres procesos críticos seleccionados en [
 - **Plan de protección de datos personales** (Ley 1581): solo datos sintéticos o anonimizados en desarrollo y pruebas (RSG-08).
 - **Plan de conservación de evidencias:** diez años, según la política que se fije en ACT-03 (RSG-10).
 - **Plan de continuidad del equipo:** suplentes por rol (RSG-19).
+- **Plan de calidad (Entrega 2):** las páginas E2-01a a E2-05a y la vista **Plan de Medición** forman el plan de calidad del proyecto; este PMP lo integra en las secciones 4.2, 4.5, 6.5, 8.7 y 8.9.
 
 ---
 
@@ -463,7 +499,10 @@ Verificación y Pruebas es uno de los tres procesos críticos seleccionados en [
 | Sección | Brecha | Cuándo se cierra |
 |---|---|---|
 | 4.5 | La comprobación de disponibilidad mensual requiere un periodo de observación de un mes completo | Durante la operación |
-| 4.2, 6.5 y 8.7 | KPI de proceso y plan de medición de la calidad | Entrega 2 |
-| 5.1.4 | Sin criterios formales de entrada y salida de la capacitación | Revisión del PMP 2.0 |
-| 8.2 | Sin criterios de éxito medibles por tipo de decisión | Revisión del PMP 2.0 |
-| 8.9 y Paso 7 | Faltan las citas verificadas y las caracterizaciones completas de los tres procesos críticos | Al completar y verificar 07c, 07d y 07e |
+| 5.1.4 | Sin criterios formales de entrada y salida de la capacitación | Revisión del PMP 3.0 |
+| 8.2 | Sin criterios de éxito medibles por tipo de decisión | Revisión del PMP 3.0 |
+| 8.9 y Paso 7 | Las caracterizaciones de 07c, 07d y 07e están completas, pero 102 de sus 144 citas no coinciden con el texto oficial de la ISO 12207 o de CMMI | Al cerrar el issue #120 |
+| 6.5 | Las descripciones de 6 medidas de producto (RAv-1-G, RRe-1-G, SCo-1-G, SAc-1-G, UAc-1-G y ULe-1-G) se reconstruyeron de fuentes secundarias porque la ISO/IEC 25023 no está disponible para el equipo | Al contrastarlas con el texto de la norma |
+| 8.7 | La medida de capacidad (RNF-07) queda pendiente hasta que el cliente acuerde el volumen objetivo (RSG-21) | Al acordar el volumen en ACT-03 |
+
+**Brechas cerradas en esta versión:** plan de medición de la calidad (antes en 6.5 y 8.7) y KPI de proceso (antes en 4.2), cubiertos por la Entrega 2.
