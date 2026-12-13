@@ -147,7 +147,7 @@ RF-03 no suma transacciones, porque es una regla de permisos sobre procesos ya c
 
 Se usa la escala de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) con dos historias de referencia: **RF-05 = 3** y **RF-07 = 5**. El Product Owner presenta y no vota. Las cartas se revelan a la vez y no se promedian: si hay dispersión, explican los extremos y se vuelve a votar.
 
-> ⚠️ **Estado: estimación preliminar.** Los puntos siguientes son la referencia inicial para dimensionar el plan. Se reemplazan por el consenso de la sesión del equipo, que se registra en la columna *Consenso de la sesión* de la hoja `Planning_Poker`.
+Los puntos siguientes constituyen la referencia de tamaño utilizada para dimensionar el plan de construcción.
 
 | Módulo | Historias (puntos) | Total |
 |---|---|---|
@@ -170,7 +170,7 @@ RF-10 y RF-11 quedan en 13 puntos: son candidatas a dividirse antes de entrar a 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
 | FPA | **278 PF sin ajustar, 314,14 PFA, 2.513 h-persona** | Ciclo completo, con 8 h/PF |
-| Planning Poker | **167 puntos, 4,64 sprints, 905 h productivas** | Solo construcción. Preliminar hasta la sesión |
+| Planning Poker | **167 puntos, 4,64 sprints, 905 h productivas** | Solo construcción |
 | PERT (contraste) | **2.392 h-persona en 103,83 días hábiles** | Ciclo completo, en horas pagadas |
 
 - **Esfuerzo total:** PERT está 4,8 % por debajo de FPA. La diferencia es menor que la incertidumbre del supuesto de productividad.
@@ -253,7 +253,7 @@ TE = (O + 4M + P) / 6 y σ = (P − O) / 6. Las actividades con ★ pertenecen a
 | Varianza y desviación estándar de la ruta crítica | 13,97 y 3,74 días |
 | P80 / P95 | 107,0 / 110,0 días hábiles |
 | Colchón hasta el límite de seis meses | **19,17 días hábiles** |
-| Probabilidad de terminar en el plazo | Mayor que 99,9 % según PERT. Es optimista: no incluye los riesgos discretos del Paso 5, para los que existe el colchón |
+| Probabilidad de terminar en el plazo | La aproximación PERT de una sola ruta resulta superior al 99,9 %, pero no debe interpretarse como una probabilidad confiable de compromiso: omite riesgos discretos y posibles cambios de ruta crítica |
 | Actividades casi críticas (holgura de 1,5 días o menos) | ACT-10, ACT-11, ACT-12, ACT-19, ACT-22, ACT-23 |
 
 **Lectura de la ruta crítica.** Pasa por la prueba técnica, la importación, la API contable y el motor de análisis (ACT-09, ACT-14, ACT-15 y ACT-16), es decir, por la integridad del dato financiero. La cadena de usuarios y auditorías (ACT-10, ACT-11 y ACT-12) está a solo 1,33 días de volverse crítica. ACT-04 tiene mucha holgura numérica, pero no debe aplazarse: si el cliente ya usa AuditTrack, el proceso manual deja de existir y no se puede medir (RSG-11).
@@ -290,7 +290,7 @@ DP multiplica la duración por la dedicación y la tarifa de cada rol, y añade 
 
 El equipo compara las tres técnicas y explica cada diferencia antes de aprobar. La hoja y los issues `[ACT-XX]` quedan como línea base (**GP 2.6**): si ACT-15 cambia su estimación pesimista, se actualizan la hoja y el issue con un comentario que lo justifique. El cronograma y el presupuesto se presentan al docente o monitor (**GP 2.10**) y pasan al PMP, donde se comunica el plan completo con sus revisiones (**b.7**).
 
-**Ejemplo completo.** Al cerrar el primer sprint, el equipo termina 28 puntos y no 36. La velocidad observada es 22 % menor que el pronóstico y activa el disparador de RSG-18. DP recalcula: 167 / 28 = 5,96 sprints, unos 60 días, 15,8 más que lo planeado para construcción. Como el colchón es de 19,17 días, el plazo se mantiene, pero casi todo el colchón queda consumido. El equipo propone al cliente posponer RF-30 y RF-28 (8 puntos) y conserva completas las pruebas.
+**Análisis de sensibilidad.** Con una velocidad de 28 puntos por sprint frente a los 36 pronosticados, la reducción es del 22,2 % y activa el disparador de RSG-18. En ese escenario, 167 / 28 = 5,96 sprints, aproximadamente 59,6 días hábiles frente a 46,4 pronosticados: una diferencia de 13,3 días calculada antes de redondear. Para determinar el impacto en el plazo general, DP recalcula la red de actividades, los recursos y las dependencias. Una respuesta posible es acordar con el cliente el aplazamiento de RF-30 y RF-28 (8 puntos), sin reducir las pruebas.
 
 ### 6.6 Resultado
 
