@@ -121,7 +121,7 @@ El proyecto entrega los cinco módulos funcionales (MOD-01 a MOD-05) más los re
 
 Duración esperada: 103,83 días hábiles (P95 = 110), con 19 días de colchón frente al límite.
 
-**Pagos (propuesta):** 15 % a la firma, 20 % en H3, 25 % en H6, 25 % en H7 y 15 % con el acta de aceptación en H8. **Brecha:** las condiciones definitivas se fijan en el contrato ([[08b-Contrato]]), aún no redactado.
+**Pagos:** 15 % a la firma, 20 % en H3, 25 % en H6, 25 % en H7 y 15 % con el acta de aceptación en H8, según [[08b-Contrato]].
 
 ### 1.2 Evolución del plan
 
@@ -217,7 +217,7 @@ El equipo trabaja en remoto; no se requieren oficinas. La seguridad física se r
 | Extensión (RF-20, RF-21) | Bloqueo en 10 s o menos en el 100 % de los casos | Prueba de acceso por rol |
 | Metas de negocio | -30 % de tiempo y -20 % de errores | Piloto frente a línea base (ACT-28) |
 
-El cliente y la consultora firman el acta de aceptación al cerrar H8. **Brecha:** el formato del acta y el procedimiento ante un rechazo se fijan en el contrato.
+El cliente y la consultora firman el acta de aceptación al cerrar H8. El contrato establece el contenido del acta y el procedimiento de rechazo. La disponibilidad mensual requiere observación durante un mes completo; un piloto más corto no la demuestra por sí solo.
 
 ### 4.6 Organización del proyecto
 
@@ -264,7 +264,7 @@ El tamaño se estimó con tres técnicas ([[06a-Intro-Estimacion]]):
 
 Las tres coinciden con diferencias de 5 % a 14 %. **Confianza:** P80 = 107 días y P95 = 110 días.
 
-**Reestimación:** al cerrar el primer sprint se reemplaza la velocidad pronosticada por la observada, y después en cada hito. **Brecha:** los puntos de Planning Poker son preliminares hasta la sesión de votación del equipo.
+**Reestimación:** al cerrar el primer sprint se reemplaza la velocidad pronosticada por la observada, y después en cada hito.
 
 #### 5.1.2 Plan de personal
 
@@ -462,9 +462,8 @@ Verificación y Pruebas es uno de los tres procesos críticos seleccionados en [
 
 | Sección | Brecha | Cuándo se cierra |
 |---|---|---|
-| 1.1.4 y 4.5 | Pagos, acta de aceptación y procedimiento de rechazo dependen del contrato | Al redactar [[08b-Contrato]] |
+| 4.5 | La comprobación de disponibilidad mensual requiere un periodo de observación de un mes completo | Durante la operación |
 | 4.2, 6.5 y 8.7 | KPI de proceso y plan de medición de la calidad | Entrega 2 |
-| 5.1.1 | Puntos de Planning Poker preliminares | Sesión de votación del equipo |
 | 5.1.4 | Sin criterios formales de entrada y salida de la capacitación | Revisión del PMP 2.0 |
 | 8.2 | Sin criterios de éxito medibles por tipo de decisión | Revisión del PMP 2.0 |
-| 8.9 y Paso 7 | Caracterización con citas de los tres procesos críticos | Al completar 07c, 07d y 07e |
+| 8.9 y Paso 7 | Faltan las citas verificadas y las caracterizaciones completas de los tres procesos críticos | Al completar y verificar 07c, 07d y 07e |
