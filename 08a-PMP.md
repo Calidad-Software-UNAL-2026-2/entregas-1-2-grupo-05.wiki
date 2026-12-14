@@ -21,7 +21,7 @@
 | DevOps, seguridad y backend (DS) | `andresaris1` | Pendiente |
 | Representante del cliente (comité evaluador) | Docente / monitor | Pendiente |
 
-La aprobación de cada integrante se registra con un comentario en el issue de revisión cruzada del PMP.
+La aprobación de cada integrante se registra con un comentario en el issue de revisión cruzada del PMP (#121).
 
 ## Historial de cambios
 
